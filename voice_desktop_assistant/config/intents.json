@@ -1,0 +1,73 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "keywords": ["hello", "hi", "hey", "good morning", "good evening", "good afternoon", "howdy"],
+      "responses": ["Hello! How can I assist you?", "Hi there! What can I do for you?", "Hey! Ready to help."]
+    },
+    {
+      "tag": "farewell",
+      "keywords": ["bye", "goodbye", "exit", "quit", "stop", "shut down assistant", "see you"],
+      "responses": ["Goodbye! Have a great day!", "See you later!", "Farewell! Take care."]
+    },
+    {
+      "tag": "open_app",
+      "keywords": ["open", "launch", "start", "run", "execute"],
+      "responses": ["Opening {app} for you.", "Launching {app} now.", "Starting {app}."]
+    },
+    {
+      "tag": "search_web",
+      "keywords": ["search", "google", "look up", "find", "browse", "search for"],
+      "responses": ["Searching for {query} on the web.", "Looking up {query}."]
+    },
+    {
+      "tag": "time",
+      "keywords": ["time", "what time", "current time", "clock"],
+      "responses": ["The current time is {time}."]
+    },
+    {
+      "tag": "date",
+      "keywords": ["date", "today", "what day", "current date", "day is it"],
+      "responses": ["Today is {date}."]
+    },
+    {
+      "tag": "weather",
+      "keywords": ["weather", "temperature", "forecast", "raining", "sunny", "climate"],
+      "responses": ["Fetching weather information for you."]
+    },
+    {
+      "tag": "system_info",
+      "keywords": ["cpu", "memory", "ram", "disk", "battery", "system", "performance"],
+      "responses": ["Fetching system information."]
+    },
+    {
+      "tag": "screenshot",
+      "keywords": ["screenshot", "capture screen", "take screenshot", "screen capture"],
+      "responses": ["Taking a screenshot now."]
+    },
+    {
+      "tag": "wikipedia",
+      "keywords": ["wikipedia", "tell me about", "what is", "who is", "explain", "define"],
+      "responses": ["Searching Wikipedia for {query}."]
+    },
+    {
+      "tag": "volume",
+      "keywords": ["volume", "louder", "quieter", "mute", "unmute", "increase volume", "decrease volume"],
+      "responses": ["Adjusting volume."]
+    },
+    {
+      "tag": "joke",
+      "keywords": ["joke", "funny", "make me laugh", "tell me a joke"],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "Why did the computer go to the doctor? It had a virus!",
+        "I told my computer I needed a break. Now it won't stop sending me Kit-Kat ads."
+      ]
+    },
+    {
+      "tag": "unknown",
+      "keywords": [],
+      "responses": ["I'm not sure I understand. Could you rephrase that?", "Sorry, I didn't catch that. Can you try again?"]
+    }
+  ]
+}
